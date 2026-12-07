@@ -1,0 +1,8 @@
+- City aliases failed for mixed-case inputs; normalized case and whitespace before lookup.
+- Experience ranges used the last number; now use the minimum number and preserve fresher/internship rules.
+- Duplicate keys were case-sensitive; normalize company, title and city, including aliases.
+- Keep the first occurrence of each duplicate, as the original implementation did; ignore URL differences for identity.
+- Added search with city/title filters, optional fresher filtering and newest-first results.
+- Added a FastAPI GET /jobs endpoint and 10 additional tests.
+- Discarded the earlier mock-data prototype; retained the supplied dataset and original tests unchanged.
+- All 13 local tests passed; hidden tests and live deployment have not been verified.
